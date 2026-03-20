@@ -1,16 +1,31 @@
-# React + Vite
+# Web Development Lab 5- - Crypto Hustle Lite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Submitted by: **Brianna Chung Z23744895**
 
-Currently, two official plugins are available:
+This web app: The online application you are developing monitors cryptocurrency information, presenting a list of a minimum of thirty cryptocurrencies along with their names, pictures, and USD prices that are obtained using the CryptoCompare API. By symbol, users can look for particular coins. A list of cryptocurrency scams from the CryptoScamDB API is also displayed via the app's side navigation bar. The application provides a smooth experience for reading and browsing crypto information by utilizing React's useEffect() hook for API calls, useState() for state management, and conditional rendering to retrieve real-time data and enable user interaction.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Time spent: **5** hours spent in total
 
-## React Compiler
+## Required Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [X] User can view a list of at least 30 cryptocurrencies, including the image, name, and price of the coin in US dollars
+- [X] User can search for a specific coin in the list of cryptocurrencies by symbol
 
-## Expanding the ESLint configuration
+## Goals
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+- [X] Create an API key
+- [X] Read API documentation to understand how to make requests, either in GitHub docs or using the examples on the organization’s website
+- [X] Use the useEffect() hook as a replacement for previous mount/unmount functions
+- [X] Fetch API data with async/await syntax
+- [X] Use props to send variable data to a component for use in a variety of use cases
+- [X] Use conditional rendering, either with if statements or ternary operators, to display information on the page only when necessary and return to a default state if not
+- [X] Additionally practice using CSS to format pages
+
+## Video Walkthrough
+
+
+
+## Notes
+
+There might have been a number of difficulties when developing the app. Ensuring correct API integration, especially when managing asynchronous calls using fetch or Axios and efficiently handling errors or empty answers, may provide a problem. State management is another difficulty, particularly when handling dynamic updates such as search functionality and making sure the application refreshes the data that is displayed without needless re-rendering. Managing loading statuses, showing fallback user interface elements (such as loading spinners or error warnings), and guaranteeing a seamless user experience when the data is being fetched or fails to load are all challenging tasks for conditional rendering. Furthermore, it might have been difficult to make the user interface (UI) intuitive and responsively style the program, especially when it came to making sure the layout worked effectively across a variety of screen sizes. 
