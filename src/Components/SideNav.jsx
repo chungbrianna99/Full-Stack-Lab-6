@@ -3,7 +3,7 @@ import CryptoScam from "./CryptoScam"; // Import the CryptoScam component
 
 const SideNav = () => {
   return (
-    <div className="side-nav">
+    <div className="sidenav">
       <div className="side-nav-content">
        
         {/* You can add other navigation items here */}

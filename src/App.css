@@ -93,6 +93,23 @@ ul {
   background-color: #333;
 }
 
+.coin-link {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+.coin-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
 /* Coin Icon */
 .coin-icon {
   width: 35px;
@@ -122,6 +139,11 @@ ul {
   display: flex;
   align-items: center;
   gap: 12px; /* Space between icon and name */
+}
+
+.coin-symbol {
+  color: #aaa;
+  font-weight: normal;
 }
 
 .coin-price {
