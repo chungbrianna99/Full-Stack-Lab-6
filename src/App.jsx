@@ -26,7 +26,7 @@ const App = () => {
         } else {
           setError("No cryptocurrency data found.");
         }
-      } catch (error) {
+      } catch {
         setError("Error fetching cryptocurrency data.");
       } finally {
         setLoadingCrypto(false);
