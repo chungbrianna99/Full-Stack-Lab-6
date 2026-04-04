@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useParams } from "react-router";
+import CoinChart from "./Coincharts";
 
 const CoinDetail = () => {
   const { symbol } = useParams(); // Get the coin's symbol from the URL
@@ -37,6 +38,8 @@ const CoinDetail = () => {
               <tr><td>24h Low</td><td>${coinDetails.market_data?.low_24h?.usd || "N/A"}</td></tr>
             </tbody>
           </table>
+            <h2>Price Chart (Last 30 Days)</h2>
+            <CoinChart symbol={coinDetails.symbol} />
         </>
       ) : (
         <p>Loading...</p>
