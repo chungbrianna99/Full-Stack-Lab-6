@@ -7,6 +7,6 @@ const CoinInfo = ({ name, symbol, price, image }) => {
       {name} <span className="tab"></span> ${price.toFixed(2)} USD
     </li>
   );
-};
+}
 
 export default CoinInfo;
